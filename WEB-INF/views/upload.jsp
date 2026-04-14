@@ -577,7 +577,7 @@
     <div class="footer-left">
         <strong>한전KDN</strong> &nbsp;YOLO AI 전주 부품 탐지 시스템 &nbsp;|&nbsp; Powered by YOLOv8 &amp; Spring MVC
     </div>
-    <div class="footer-right">ⓒ 2025 Korea Electric Power Data Network. All rights reserved.</div>
+    <div class="footer-right">ⓒ 2026 Kepco KDN. All rights reserved.</div>
 </footer>
 
 <script>
