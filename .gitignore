@@ -1,0 +1,41 @@
+# === 프로젝트 특정 설정 ===
+# 분석 결과 데이터 폴더 제외 (질문하신 내용)
+/results/*
+
+# === Java/JSP 및 빌드 산출물 ===
+*.class
+*.war
+*.ear
+*.jar
+
+# 빌드 결과물이 저장되는 폴더 (Maven/Gradle 기준)
+/target/
+/build/
+/out/
+
+# === Tomcat 런타임 관련 ===
+# Tomcat이 실행되면서 생성하는 임시 파일들
+/work/
+/temp/
+/logs/
+
+# === IDE (개발도구) 설정 파일 ===
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# === OS 및 기타 임시 파일 ===
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
